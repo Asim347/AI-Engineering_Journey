@@ -1,0 +1,31 @@
+term,definition,category
+Python,A high-level programming language used for general-purpose development,Programming
+Java,A class-based object-oriented programming language,Programming
+C++,A general-purpose programming language supporting object-oriented programming,Programming
+JavaScript,A programming language used to create interactive web applications,Web Development
+HTML,A markup language used to structure web pages,Web Development
+CSS,A stylesheet language used to design web pages,Web Development
+Flask,A lightweight Python web framework,Web Development
+API,A way for software applications to communicate,Development
+REST,A software architectural style for designing network applications,Development
+JSON,A lightweight data interchange format,Data Formats
+CSV,A file format that stores tabular data using comma-separated values,Data Formats
+SQL,A language used to manage relational databases,Database
+MySQL,An open-source relational database management system,Database
+PostgreSQL,An advanced open-source relational database system,Database
+MongoDB,A document-oriented NoSQL database,Database
+NumPy,A Python library for numerical computing,Python Libraries
+Pandas,A Python library for data manipulation and analysis,Python Libraries
+Matplotlib,A Python library for creating data visualizations,Python Libraries
+Scikit-learn,A Python library for machine learning,Machine Learning
+Machine Learning,A field of artificial intelligence that learns patterns from data,AI
+Deep Learning,A branch of machine learning based on multi-layer neural networks,AI
+Neural Network,A computing model inspired by interconnected biological neurons,AI
+Artificial Intelligence,The field of creating systems that perform tasks requiring human-like intelligence,AI
+Git,A distributed version control system,Tools
+GitHub,A platform for hosting and collaborating on Git repositories,Tools
+Linux,An open-source operating system family,Operating Systems
+Terminal,A text-based interface for interacting with a computer,Operating Systems
+Pytest,A Python framework used for automated testing,Testing
+Debugging,The process of finding and fixing errors in software,Programming
+Algorithm,A step-by-step procedure for solving a problem,Computer Science
