@@ -1,45 +1,50 @@
 # AI Engineering Journey 🚀
 
-A structured 16-week journey to develop strong foundations and practical skills in Artificial Intelligence Engineering.
+A structured 36-week journey (213 lessons) to build strong foundations and practical skills in AI Engineering, from Python and backend development to machine learning, deep learning, LLMs, RAG, agents and production deployment.
 
 ## About This Repository
 
-This repository documents my learning journey toward becoming an AI Engineer.
+This repository documents my learning journey toward becoming a full AI Engineer.
 
 The focus is on understanding concepts deeply, implementing them through hands-on coding, solving practical problems, and building real-world projects.
 
-Rather than simply completing tutorials, I aim to develop strong engineering fundamentals and the ability to design, build, test, and deploy AI-powered applications.
+Rather than simply completing tutorials, I aim to develop strong engineering fundamentals and the ability to design, build, test, evaluate, deploy and monitor AI-powered applications.
+
+This repository holds my **notes and practice code**. Each major project lives in its own repository (see [Projects](#projects)).
 
 ## Learning Objectives
 
-- Build strong programming and computer science fundamentals.
-- Understand Machine Learning and Deep Learning.
-- Learn Large Language Models (LLMs) and their underlying concepts.
-- Develop applications using LangChain and LangGraph.
-- Understand AI agents and agentic workflows.
-- Learn Docker and deployment practices.
-- Build practical, production-oriented AI projects.
-- Develop professional Git, GitHub, and software engineering skills.
+- Build strong programming, backend and computer science fundamentals.
+- Learn the math and statistics behind machine learning.
+- Understand the main Machine Learning algorithms: supervised, unsupervised and reinforcement learning.
+- Understand Deep Learning: CNNs, RNN/LSTM, transformers, autoencoders, GANs and diffusion models.
+- Work with Large Language Models: prompting, structured outputs, fine-tuning (LoRA/QLoRA), RLHF and DPO.
+- Build RAG systems with vector databases, and AI agents with tool calling and MCP.
+- Evaluate, secure and monitor AI systems (evals, guardrails, MLOps).
+- Containerize with Docker and deploy to the cloud with CI/CD.
+- Develop professional Git, GitHub and software engineering habits.
+- Build a public portfolio and prepare for AI engineering jobs and freelance work.
 
 ## Technology Stack
 
 | Area | Technologies |
 |---|---|
-| Programming | Python |
-| Version Control | Git, GitHub |
+| Programming | Python, SQL |
+| Version Control | Git, GitHub, GitHub Actions |
 | Development | VS Code, Linux |
-| Machine Learning | NumPy, Pandas, Scikit-learn |
-| Deep Learning | PyTorch |
-| LLM Engineering | LLM APIs, Transformers |
-| AI Frameworks | LangChain, LangGraph |
-| Containerization | Docker |
-| Deployment | APIs, Cloud Platforms |
+| Backend | FastAPI, PostgreSQL, SQLAlchemy, Redis, authentication |
+| Data and Machine Learning | NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, XGBoost, LightGBM, MLflow |
+| Deep Learning | PyTorch, TensorFlow/Keras |
+| LLM Engineering | LLM APIs, Hugging Face Transformers, PEFT/TRL (LoRA, QLoRA) |
+| RAG and Agents | FAISS, pgvector, Qdrant, Chroma, Pinecone, LangChain, LangGraph, MCP |
+| MLOps and Deployment | Docker, Docker Compose, Cloud platforms, CI/CD, monitoring |
+| Analytics | Power BI, Excel |
 
 *Technologies will be introduced progressively as the journey advances.*
 
 ## Repository Structure
 
-This repository follows a topic-based organization rather than a day-based structure.
+Topic folders are numbered in the order I study them. Each folder holds notes, examples and practice code.
 
 ```text
 AI-Engineering_Journey/
@@ -47,52 +52,80 @@ AI-Engineering_Journey/
 ├── README.md
 ├── ROADMAP.md
 ├── .gitignore
+├── requirements.txt
 │
-├── Python/
-│   ├── Fundamentals/
-│   ├── Data-Structures/
-│   ├── Functions/
-│   ├── OOP/
-│   ├── File-Handling/
-│   ├── Modules-and-Packages/
-│   └── Projects/
+├── 01-Python/
+├── 02-Git/
+├── 03-Linux/
+├── 04-Backend-Development/
+├── 05-Job-API/
+├── 06-Authentication/
+├── 07-Redis-Config-Logging/
+├── 08-.../                  <- next topics continue the numbering
 │
-├── Machine-Learning/
-├── Deep-Learning/
-├── LLMs/
-├── LangChain-LangGraph/
-├── Docker/
-│
-└── Projects/
+└── Projects/                <- links and small demos; big projects get their own repo
 ```
 
-Folders will be created as the corresponding topics are studied.
+Inside each topic folder:
+
+```text
+NN-Topic-Name/
+├── notes.md          <- short notes in my own words
+├── examples/         <- code from the lesson
+├── practice/         <- practice questions and the hands-on task
+└── tests/            <- tests, where relevant
+```
+
+Folders are created as the corresponding topics are studied.
 
 ## Learning Methodology
 
-Each topic follows a consistent learning approach:
+Each topic follows a consistent approach:
 
-1. **Conceptual Learning:** Understand what, why, how, when, and where.
-2. **Technical Depth:** Explore internal mechanisms, terminology, and best practices.
-3. **Code Demonstrations:** Implement concepts using practical examples.
-4. **Hands-on Practice:** Solve exercises from basic to advanced.
-5. **Real-World Applications:** Connect concepts with actual engineering problems.
-6. **Projects:** Build practical applications.
-7. **Documentation:** Maintain organized notes and code.
-8. **GitHub:** Track progress and maintain version history.
-9. **Deployment:** Deploy suitable projects and verify their functionality.
+1. **Conceptual Learning:** about 30% theory. Understand what, why, how and when.
+2. **Code Demonstrations:** about 70% practical examples, from easy to harder.
+3. **Hands-on Practice:** one practice question per concept, then a mini task.
+4. **Real-World Applications:** connect each concept to an actual engineering problem.
+5. **Projects:** build practical applications on real data or for real users.
+6. **Documentation:** keep organized notes and clean READMEs.
+7. **GitHub:** commit after every lesson to keep a visible history.
+8. **Deployment:** deploy suitable projects and verify they work.
+9. **Evaluation:** measure results with a number, not just a demo.
 
 ## Study Commitment
 
-- Duration: 16 Weeks
-- Daily Study Time: 2–3 Hours
-- Approach: Fundamentals + Practical Implementation
-- Development Environment: VS Code
-- Progress Tracking: ROADMAP.md
+- **Duration:** 36 weeks (213 lessons), Monday to Saturday, Sunday is rest
+- **Daily Study Time:** about 2-3 hours
+- **Approach:** Fundamentals + hands-on implementation + projects
+- **Development Environment:** VS Code
+- **Progress Tracking:** [ROADMAP.md](ROADMAP.md) and a personal Excel study plan
+- **Weekly Hiring Routine:** applications, networking, interview practice and portfolio updates alongside the lessons
+
+## Roadmap Overview
+
+| Phase | Focus |
+|---|---|
+| 1. Foundations | Python, Git, Linux, backend development, FastAPI, SQL, Docker, authentication |
+| 2. Math and Machine Learning | Linear algebra, statistics, classic ML algorithms, Kaggle-style projects |
+| 3. Reinforcement and Deep Learning | RL, PyTorch, Keras, CNNs, RNN/LSTM, autoencoders, GANs, diffusion, GNNs, computer vision |
+| 4. NLP and Transformers | Embeddings, attention, transformers, machine translation |
+| 5. LLM Engineering | LLM APIs, structured outputs, fine-tuning, RLHF and DPO |
+| 6. RAG and Agents | Document pipelines, vector databases, hybrid search, agents, MCP, data analyst agent |
+| 7. Production AI | Evals, security, MLOps, Docker, cloud deployment, CI/CD, monitoring |
+| 8. Career | Portfolio, interview prep, freelancing and job applications |
+
+## Projects
+
+Each project has its own repository with a README, results and a demo.
+
+| Project | Description | Status | Link |
+|---|---|---|---|
+| Translation Job API | FastAPI, PostgreSQL, Redis and Docker | In progress | *add link* |
+| *More projects will be added as they are built* | | | |
 
 ## Progress Tracking
 
-The [16-Week Roadmap](ROADMAP.md) contains the planned learning sequence and progress status.
+The [Roadmap](ROADMAP.md) contains the planned learning sequence and progress status. I update it weekly.
 
 ## Philosophy
 
